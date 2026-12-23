@@ -45,7 +45,7 @@ ExpertDX stores the knowledge of an experienced technician into a structured kno
 - Knowledge Base: JSON
 - Inference Method: Forward Chaining
 - Uncertainty Handling: Certainty Factor
-- Deployment: Streamlit Community Cloud
+- Deployment: local Streamlit runtime; no public deployment is available yet
 - Version Control: Git + GitHub
 
 ---
@@ -90,8 +90,8 @@ project_sistempakar/
 Clone the repository:
 
 ```
-git clone https://github.com/arimon17/project-sistempakar.git
-cd project-sistempakar
+git clone https://github.com/arimon17/sistempakar-ExpertDX.git
+cd sistempakar-ExpertDX
 ```
 
 Install dependencies:
@@ -116,7 +116,7 @@ http://localhost:8501
 
 ## Live Demo
 
-[Add your Streamlit Cloud URL here]
+No public live demo is available yet. Run the application locally using the instructions above.
 
 ---
 
